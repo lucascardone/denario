@@ -1,0 +1,24 @@
+mercado
+pago
+Comprobante de transferencia
+27/octubre/2026 a las 21:06.
+$ 9.500
+Motivo: Varios
+Origen y destino
+Juan Martín Pérez
+Mercado Pago
+CVU: 0000003100011112222333
+CUIT/CUIL: 20-11111111-1
+María Laura Gómez
+Mercado Pago
+CVU: 0000003100044445555666
+CUIT/CUIL: 27-22222222-2
+N.° de operación de Mercado Pago
+123456789012
+Mago, tu asistente
+Hacé pagos y
+Transferí $ 3.00
+transferencias por
+para Alejandra
+mensaje o audio
+Enviado!
